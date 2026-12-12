@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "منظومة حساب الإجازات - Egypt Hotels HR",
+  "short_name": "رصيد الإجازات",
+  "description": "منظومة إدارة أرصدة وإجازات الموظفين مع المزامنة السحابية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f4c81",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
